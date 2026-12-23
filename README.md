@@ -19,11 +19,14 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 ## 🛠️ How to Use This Project
 
 1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+This project analyzes customer shopping behavior to identify purchasing trends, customer preferences, and sales patterns.
+Analyze customer purchasing behavior.
+Identify popular products and categories.
+Understand customer demographics.
+Evaluate discounts and subscription patterns.
+Develop an interactive Power BI dashboard.
+Present business insights through reports and presentations.
+3. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
 
     This file contains:
 
@@ -35,7 +38,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
       - Connection to SQL Database
   
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+4. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
 
       - Create a database in SQL
 
@@ -45,7 +48,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
   
       - Answer Business Questions using SQL Queries 
       
-4. **Connect the SQL Database to Power BI**
+5. **Connect the SQL Database to Power BI**
 
       - Open **customer_behavior_dashboard.pbix**
    
@@ -57,13 +60,3 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
    
       - Build presentation deck using Gamma AI
 
-
-
-I break down complex data topics into simple, practical content that actually helps you land a job.
-
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
-
-
-
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
